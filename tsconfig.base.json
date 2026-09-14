@@ -1,0 +1,33 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "resolveJsonModule": true,
+    "allowJs": false,
+    "strict": true,
+    "noImplicitAny": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "skipLibCheck": true,
+    "jsx": "preserve",
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "forceConsistentCasingInFileNames": true,
+    "baseUrl": ".",
+    "paths": {
+      "@invoice-generator/types": ["packages/types/src/index.ts"],
+      "@invoice-generator/types/*": ["packages/types/src/*"],
+      "@invoice-generator/server/*": ["apps/server/*"],
+      "@invoice-generator/clients": ["packages/modules/clients/src/index.ts"],
+      "@invoice-generator/invoices": ["packages/modules/invoices/src/index.ts"],
+      "@invoice-generator/organization": ["packages/modules/organization/src/index.ts"],
+      "@invoice-generator/ui": ["packages/ui/src/index.tsx"]
+    }
+  }
+}

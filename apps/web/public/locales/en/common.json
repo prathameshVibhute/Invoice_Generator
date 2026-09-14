@@ -1,0 +1,17 @@
+{
+  "app": {"name": "Invoice Generator"},
+  "navigation": {"invoices": "Invoices", "clients": "Clients"},
+  "screens": {
+    "invoicesTitle": "Invoices",
+    "clientsTitle": "Clients",
+    "organizationTitle": "Organization",
+    "modulePlaceholder": "This module is scaffolded and ready for its business workflows."
+  },
+  "auth": {
+    "login": "Log in",
+    "email": "Email",
+    "password": "Password",
+    "loginFailed": "Unable to log in with those details.",
+    "checkingSession": "Checking your session..."
+  }
+}
